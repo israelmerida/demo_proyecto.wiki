@@ -5,3 +5,4 @@ Welcome to the demo_proyecto wiki!
     2. mision
     3. vision
 2. descripcion del problema 
+    1. planteamiento del problema
